@@ -43,4 +43,6 @@ function ENT:OnInitialize()
 end
 ```
 
+**NOTE: The first seat added will ALWAYS be considered the pilot seat, regardless of whether or not you call it pilot!**
+
 ## Weapons
