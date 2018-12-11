@@ -1,7 +1,7 @@
 * [[Developers|Developers]]
-  * Configuration
-  * Settings
-  * Seats
-  * Weapons
+  * [[Configuration|Developers#Configuration]]
+  * [[Settings|Developers#Settings]]
+  * [[Seats|Developers#Seats]]
+  * [[Weapons|Developers#Weapons]]
 * [[Servers|Servers]]
 * [[Players|Players]]
