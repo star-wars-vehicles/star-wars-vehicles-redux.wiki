@@ -4,5 +4,7 @@
   * [[Seats|Developers#Seats]]
   * [[Weapons|Developers#Weapons]]
 * [[Servers|Servers]]
+  * [[Settings|Servers#Settings]]
+  * [[Hooks|Servers#Hooks]]
 * [[Players|Players]]
   * [[Settings|Players#Settings]]
