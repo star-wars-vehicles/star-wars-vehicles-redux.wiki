@@ -5,3 +5,4 @@
   * [[Weapons|Developers#Weapons]]
 * [[Servers|Servers]]
 * [[Players|Players]]
+  * [[Settings|Players#Settings]]
