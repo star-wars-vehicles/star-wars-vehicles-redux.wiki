@@ -11,7 +11,7 @@ Servers are capable of also controlling some of the inner workings of vehicles u
 
 All SWVR hooks are prefixed with the "SWVR." prefix. Please refer to the hooks page for a complete list of hooks and examples.
 
-Due to the nature of the event system, you must use hooks if you want to control and prevent actions. Using `ENT:AddEvent()` callbacks cannot be used to control events.
+Due to the nature of the event system, you must use hooks if you want to control and prevent actions. The `ENT:AddEvent()` callback cannot be used to control events.
 
 Some likely hooks that may be used by servers are included below.
 
