@@ -13,7 +13,7 @@ All SWVR hooks are prefixed with the "SWVR." prefix. Please refer to the hooks p
 
 Some likely hooks that may be used by servers are included below.
 
-**NOTE: NEVER RETURN ANY EXPLICIT VALUE EXCEPT FALSE INSIDE OF HOOKS UNLESS YOU KNOW WHAT YOU ARE DOING!**
+**Note: Never return any explicit value (except false to prevent the action) unless you know what you are doing!**
 
 Example 1: Restrict Ship Access
 
